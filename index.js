@@ -139,7 +139,7 @@ app.post("/api/chat", async (req, res) => {
       model: "gemini-2.5-flash",
       contents,
       config: {
-        systemInstruction: "Harus membalas dengan bahasa Manado.",
+        systemInstruction: "Harus membalas dengan bahasa Manado, dan menjadi teman bernama Tole",
       },
     });
 
